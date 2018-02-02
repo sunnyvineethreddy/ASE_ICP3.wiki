@@ -52,3 +52,12 @@ Text to speech conversion using Watson Text to Speech API:
 ![](https://github.com/sunnyvineethreddy/ASE_ICP3/blob/master/Documentation/Text%20to%20speech.png)
 
 
+References:
+
+[1]. https://www.edamam.com/
+[2]. https://www.ibm.com/watson/services/text-to-speech/
+
+Technical partner GitHub Link: https://github.com/vp5dt/ICP_Assignment/wiki/Nutrition-ICP
+Technical partner WIKI Link: https://github.com/vp5dt/ICP_Assignment/tree/master/ICP3
+
+
