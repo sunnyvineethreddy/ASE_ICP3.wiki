@@ -8,7 +8,7 @@ LabId: 7-1
 
 Mail-id: vkpcw@mail.umkc.edu
 
-Professor: Yung Yung Lee
+Professor: Yug Yung Lee
 
 Source code:
 
