@@ -16,6 +16,10 @@ Step: 1 Creating a text box to enter the food item and a button to display the c
 
 `<input type="text" id="myItem" ng-model="fooditem" placeholder="Enter food">`
 `<button href="" id="myButton" ng-click="getTotalNutrition()">Submit</button>`
+`<div class="NutritionDetails">
+            <p ng-bind-html-unsafe="caloriesandweight.html"></p>
+            <p ng-bind-html-unsafe="caloriesandweightaudio.html"></p>
+        </div>`
 
 Step: 2 Linking EDAMAM's and watson's text to speech API's to show the calorie and weight details on entered food item.
 
